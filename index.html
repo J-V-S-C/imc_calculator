@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora IMC - João Cortabitart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <section class="imc_section">
+      <h1>Calculadora de IMC</h1>
+      <section class="input_area">
+        <label>Estatura(M):</label>
+        <input type="number" name="" id="txtHeight" />
+      </section>
+      <section class="input_area">
+        <label>Peso(KG):</label>
+        <input type="number" name="" id="txtWeight" />
+      </section>
+      <input class="button_input" type="button" id="btnCalculate" value="Calcular" />
+
+      <p id="txtIMC" class="txt_imc"></p>
+    </section>
+
+
+
+    <table>
+      <caption>
+        Tabela de IMC
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">IMC</th>
+          <th scope="col"> Classificação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="row-under">
+          <th scope="row">
+            < 18,5</th>
+          <td>Peso Baixo</td>
+        </tr>
+        <tr id="row-normal">
+          <th scope="row">18,5 - 24,9</th>
+          <td>Peso Normal</td>
+        </tr>
+        <tr id="row-over">
+          <th scope="row">25,0 - 29,9</th>
+          <td>Sobrepeso</td>
+        </tr>
+        <tr id="row-obese">
+          <th scope="row">30,0 - 34,9</th>
+          <td>Obesidade</td>
+        </tr>
+        <tr id="row-extreme">
+          <th scope="row"> > 35,0 </th>
+          <td>Obesidade Extrema</td>
+        </tr>
+      </tbody>
+
+      <h3 id="txtIMCState"></h3>
+  </main>
+  <script src=" script.js"></script>
+</body>
+
+</html>
